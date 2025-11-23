@@ -1,0 +1,7 @@
+[23-Nov-2025 18:03:07 Europe/Moscow] Query Error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'additional_links' in 'field list'
+[23-Nov-2025 18:03:07 Europe/Moscow] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'additional_links' in 'field list' in D:\OSPanel\domains\hackathon\config\database.php:60
+Stack trace:
+#0 D:\OSPanel\domains\hackathon\config\database.php(60): PDO->prepare()
+#1 D:\OSPanel\domains\hackathon\admin\challenges.php(68): Database->query()
+#2 {main}
+  thrown in D:\OSPanel\domains\hackathon\config\database.php on line 60
